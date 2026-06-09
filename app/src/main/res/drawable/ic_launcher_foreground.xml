@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Camera/Sensor Outer HUD Ring (Neo Teal) -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M 54 18 A 36 36 0 1 1 54 90 A 36 36 0 1 1 54 18" />
+        
+    <!-- Sensor wave dots (Neon Coral) -->
+    <path
+        android:strokeColor="#FF3D68"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M 28 28 A 2 2 0 1 1 28.01 28 M 80 28 A 2 2 0 1 1 80.01 28" />
+
+    <!-- Stylized Sensor Tracking Hand (Cyber White) -->
+    <path
+        android:fillColor="#F5F6F9"
+        android:pathData="M54,34 C51.8,34 50,35.8 50,38 L50,52 C50,50.9 49.1,50 48,50 C46.9,50 46,50.9 46,52 L46,55 C46,53.9 45.1,53 44,53 C42.9,53 42,53.9 42,55 L42,59 C42,57.9 41.1,57 40,57 C38.9,57 38,57.9 38,59 L38,69 C38,76.2 43.8,82 51,82 L57,82 C64.2,82 70,76.2 70,69 L70,52 C70,49.8 68.2,48 66,48 C64.9,48 64,48.9 64,50 L64,44 C64,41.8 62.2,40 60,40 C58.9,40 58,40.9 58,42 L58,38 C58,35.8 56.2,34 54,34 Z" />
+</vector>

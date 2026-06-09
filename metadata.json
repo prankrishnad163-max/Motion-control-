@@ -1,0 +1,6 @@
+{
+  "name": "HandsFree Controller",
+  "description": "Control your device hands-free using camera-based hand gestures and custom voice commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
